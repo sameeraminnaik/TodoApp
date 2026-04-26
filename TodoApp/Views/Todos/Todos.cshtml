@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Todos";
+
+}
+<link rel="stylesheet" href="~/css/TodoPage.css"/>
+
+@model List<TodoApp.Models.Todo>
+<div class="container-box">
+    <div class="Table-box">
+        <h1 id="Title">Todos</h1>
+        <br />
+
+        <h3 id="total-count">Total Todos :- @ViewBag.Count </h3>
+
+        <table>
+            <thead class="TableHeader">
+                <tr>
+                    <th id="table-title">Id</th>
+                    <th id="table-title">Title</th>
+                    <th id="table-title">Description</th>
+                    <th id="table-title">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @{
+                    foreach (var todo in Model)
+                    {
+                        <tr>
+                            <td>@todo.Id</td>
+                            <td>@todo.Title</td>
+                            <td>@todo.Description</td>
+                            <td>
+                                <a asp-action="AddEdit" asp-controller="Todos" asp-route-id="@todo.Id" class="btn btn-primary btn-sm" >Edit</a>
+                                <a asp-action="DeleteEdit" asp-controller="Todos" asp-route-id="@todo.Id" class="btn btn-danger btn-sm" >Delete</a>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+    <div>
+        <a asp-controller="Todos" asp-action="AddEdit" class="btn btn-primary">Add Todo</a>
+    </div>
+</div>

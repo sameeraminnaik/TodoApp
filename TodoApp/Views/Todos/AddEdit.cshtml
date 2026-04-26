@@ -1,0 +1,25 @@
+﻿
+@model TodoApp.Models.Todo
+
+@{
+    ViewData["Title"] = "Add/Edit Todo";
+}
+<link rel="stylesheet" href="~/css/AddEditTodo.css" />
+
+<div class="text-center">
+    <h1> Add/Edit Todo</h1>
+</div>
+
+<form asp-action="AddEditTodoSubmit" asp-comtroller="Todos">
+    <label class="mt-4">Id</label>
+    <input asp-for="Id" type="text" class="form-control" placeholder="Id will be auto generated" readonly />
+
+    <label class="mt-4">Title</label>
+    <input asp-for="Title" type="text" class="form-control" placeholder="Enter your Title" />
+
+    <label class="mt-4">Description</label>
+    <input asp-for="Description" type="text" class="form-control" placeholder="Enter your Description" />
+
+    <button type="submit" class="btn btn-primary mt-4">Save</button>
+
+</form>

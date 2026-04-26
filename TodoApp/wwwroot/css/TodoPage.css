@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    min-height: 100vh;
+    color: #fff;
+}
+
+.container-box {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.Table-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+#Title {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #38bdf8;
+    letter-spacing: 1px;
+}
+
+#total-count {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #cbd5e1;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.TableHeader {
+    background: #38bdf8;
+}
+
+#table-title {
+    padding: 16px;
+    text-align: left;
+    font-size: 17px;
+    color: #fff;
+}
+
+tbody tr {
+    background: rgba(255,255,255,0.05);
+    transition: 0.3s ease;
+}
+
+    tbody tr:nth-child(even) {
+        background: rgba(255,255,255,0.08);
+    }
+
+    tbody tr:hover {
+        background: rgba(56,189,248,0.15);
+        transform: scale(1.01);
+    }
+
+td {
+    padding: 15px;
+    color: #e2e8f0;
+    font-size: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    margin-right: 6px;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: #0ea5e9;
+    color: white;
+}
+
+    .btn-primary:hover {
+        background: #0284c7;
+        transform: translateY(-2px);
+    }
+
+.btn-danger {
+    background: #ef4444;
+    color: white;
+}
+
+    .btn-danger:hover {
+        background: #dc2626;
+        transform: translateY(-2px);
+    }
+
+.container-box > div:last-child {
+    margin-top: 25px;
+    text-align: center;
+}
+
+    .container-box > div:last-child .btn {
+        padding: 12px 22px;
+        font-size: 16px;
+    }
+
+@media (max-width: 768px) {
+    .Table-box {
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 700px;
+    }
+
+    #Title {
+        font-size: 28px;
+    }
+
+    #total-count {
+        font-size: 18px;
+    }
+}
